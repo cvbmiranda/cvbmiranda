@@ -1,74 +1,48 @@
-# Olá, eu sou o Caio Vilas Boas! 
-**Desenvolvedor de Software**
+# Caio Vilas Boas Miranda
 
-Sou estudante de Engenharia de Software na **Universidade de Brasília (UnB)** com foco em construir sistemas de ponta a ponta. Atuo desde a modelagem de banco de dados e estruturação de APIs no backend até a criação de interfaces dinâmicas no frontend e automações.
+Estudante de Engenharia de Software na Universidade de Brasília (UnB - FCTE), morando em Brasília-DF. Foco em desenvolvimento backend e full-stack, construindo APIs, modelando bancos de dados relacionais e desenvolvendo interfaces web. Atualmente busco oportunidade de estágio em desenvolvimento backend ou full-stack (Brasília-DF ou remoto).
 
-Gosto de criar soluções que não apenas resolvem problemas, mas que otimizam processos no mundo real. Meu dia a dia de trabalho envolve bastante o terminal do Linux (Ubuntu) e busco sempre aplicar boas práticas de Engenharia de Software e arquitetura limpa para entregar um código de qualidade.
-
-### 🌐 Onde me encontrar
+No dia a dia trabalho em Linux (Ubuntu), com o terminal como ferramenta principal, aplicando testes automatizados, containerização com Docker e integração contínua.
 
 <p align="left">
-  <a href="https://github.com/cvbmiranda" target="_blank"><img src="https://img.shields.io/badge/-GitHub-%23181717?style=for-the-badge&logo=github&logoColor=white"></a>
-  <a href="https://www.linkedin.com/in/caio-vilas-boas-miranda-637439271" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-  <a href="mailto:caiovbm512@gmail.com" target="_blank"><img src="https://img.shields.io/badge/-Email-%23D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
+  <a href="https://cvbmiranda.github.io" target="_blank"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge" alt="Portfólio"></a>
+  <a href="https://www.linkedin.com/in/caio-vilas-boas-miranda-637439271" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
+  <a href="mailto:caiovilasboasmiranda123@outlook.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge" alt="Email"></a>
 </p>
 
 ---
 
-### 🛠️ O que eu sei?
+### Stack Principal
 
-**Backend & Banco de Dados**
+**Backend e Banco de Dados**
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=python,nodejs,django,postgresql,supabase" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=python,nodejs,django,fastapi,postgresql,supabase" alt="Backend e Banco de Dados" />
 </p>
 
 **Frontend**
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=html,css,react,nextjs" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=ts,js,react,nextjs,tailwind" alt="Frontend" />
 </p>
 
-**DevOps, Ferramentas & SO**
+**DevOps, Ferramentas e SO**
 <p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=linux,ubuntu,docker,git,vscode" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=docker,git,githubactions,linux" alt="DevOps e Ferramentas" />
 </p>
 
 ---
 
-### 🚀 Projetos em Destaque
+### Projetos em Destaque
 
-- [**GitFica**](https://github.com/fga-eps-mds/2025.1-SGI-Backend): Sistema de gestão de incidentes gamificado desenvolvido com Django, PostgreSQL e autenticação OAuth do GitHub.
-- **Detector de Sensacionalismo (NLP)**: Projeto acadêmico de Machine Learning e Processamento de Linguagem Natural para analisar a veracidade e o tom de newsletters de tecnologia.
-- **Leoni Hub**: Sistema de gerenciamento para uma loja de aluguel de roupas formais, construído com React, Node.js e Supabase.
-- **WorldCup Hub 2026**: Aplicação web para simulação e acompanhamento das chaves da Copa do Mundo, utilizando React e Next.js.
-- **Arcadia & Games**: Jogos clássicos (Batalha Naval, Campo Minado, Jogo da Velha) desenvolvidos em Python aplicando POO, com integração de WebSockets para multiplayer em tempo real.
+- [**CognIA**](https://github.com/cvbmiranda/cognia): Sistema de gestão clínica e prontuário eletrônico para estudantes de psicologia com IA local (Ollama), criptografia Fernet, senhas com Argon2 e trilha de auditoria. *(FastAPI, Next.js, PostgreSQL, Docker)*
+- [**WorldCup Hub 2026**](https://github.com/cvbmiranda/worldcup-hub-2026) ([Demo](https://worldcup-hub-2026.vercel.app/)): Simulador interativo da Copa do Mundo de 2026 com autenticação JWT e pipeline de CI no GitHub Actions. *(Django, DRF, PostgreSQL/Supabase, Next.js)*
+- [**Sintonia Esportiva**](https://github.com/cvbmiranda/sintonia-esportiva) ([Demo](https://sintonia-esportiva.vercel.app/)): Jogo mobile e web offline focado em esportes, com gerenciamento de estado local. *(React Native, Expo, TypeScript, Zustand)*
+- [**ErgoAI**](https://github.com/unb-Sistemas-de-Machine-learning/Challenge2_inimigos_do_prompt): Assistente de ergonomia e pausas ativas com detecção de postura em tempo real e base de conhecimento em YAML/RAG. *(MediaPipe, FastAPI, React/Vite)*
+- [**LeoniHub**](https://github.com/mdsreq-fga-unb/REQ-2025.2-T02-LeoniHub): Plataforma de gestão de estoque, locações e permissões por perfil para lojas de aluguel de roupas formais. *(Node.js, React, TypeScript, Supabase/PostgreSQL)*
+- [**GitFica**](https://github.com/fga-eps-mds/2025.1-SGI-Backend): Sistema de gestão de incidentes gamificado integrado à API do GitHub com login via OAuth. *(Django, PostgreSQL, React, Docker)*
 
 ---
+### Atividade
 
-### 📈 Status do GitHub
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cvbmiranda&theme=tokyonight&hide_border=true" height="170" alt="GitHub Streak Stats" />
+<p align="left">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=cvbmiranda&theme=tokyonight&hide_border=true" height="165" alt="GitHub Streak Stats" />
 </p>
-
----
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/luizcarloslzn/luizcarloslzn/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/luizcarloslzn/luizcarloslzn/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/luizcarloslzn/luizcarloslzn/output/github-contribution-grid-snake.svg">
-</picture>
-
----
-
-
-
-> *"A força não está no número de peças no tabuleiro, mas em entender como o jogo funciona." — Shikamaru Nara*
-
-⭐ Se você gostou do meu perfil, me dê uma estrela e me siga para acompanhar meus projetos e conteúdos futuros! 
-🤝 Estou sempre aberto a colaborações, parcerias e ideias novas.
